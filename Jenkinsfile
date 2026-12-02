@@ -11,7 +11,7 @@ pipeline {
         stage('Backend - Install & Test') {
             steps {
                 echo '=== 1. Installation des dépendances Python ==='
-                bat 'pip install -r requirements.txt'
+                bat 'python -m pip install -r requirements.txt'
 
                 echo '=== 2. Exécution des tests Backend Django ==='
                 bat 'python backend/manage.py test'
